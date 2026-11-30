@@ -217,16 +217,16 @@ importers:
     dependencies:
       '@anthropic-ai/sdk':
         specifier: ^1.8.0
-        version: 1.8.0
+        version: 1.12.0
       '@google/genai':
         specifier: ^3.1.0
-        version: 3.3.0
+        version: 3.6.1
       epub:
         specifier: ^2.1.1
         version: 2.1.1
       openai:
         specifier: ^7.55.0
-        version: 7.57.0(google-auth-library@10.9.1)(ws@8.22.0)
+        version: 7.62.0(google-auth-library@10.9.1)(ws@8.22.0)
       pdf-parse:
         specifier: ^2.4.5
         version: 2.4.5
@@ -237,8 +237,8 @@ packages:
     resolution: {integrity: sha512-8V/3stJ+DVvwa+7uvupFIRjd9UvzSlW1JlSCdI6x/hXgz9INjV2lNI7LWssHSd0dJRc+ac3epl99BwaATQEkrg==}
     engines: {node: '>=24'}
 
-  '@anthropic-ai/sdk@1.8.0':
-    resolution: {integrity: sha512-yDOArk2+Qpd/djEKmZjrv7JZ+pn5iBHARJ9PAdvfhGf4H5wNqTgY/2K0/yDKdQdm8G8hrNQchMlBAHpPK7yBfg==}
+  '@anthropic-ai/sdk@1.12.0':
+    resolution: {integrity: sha512-0j9zwiQdkvr90LoiiBDUh7kae1lsNW2EqeE0vGceYne4BrmMDdDVoQ4KGOieUee0zWZbVJKsf/06JY8U5i63Xg==}
     hasBin: true
     peerDependencies:
       zod: ^3.25.0 || ^4.0.0
@@ -406,8 +406,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@google/genai@3.3.0':
-    resolution: {integrity: sha512-XLjXedj0X8UrULZz1GnlTMSQxBDFdr+NCKZkOBaSVVYqmK30C6FCnKW31Ppn0ItO9DpNspCHFui257kPNpumKQ==}
+  '@google/genai@3.6.1':
+    resolution: {integrity: sha512-DQIkZkl+VoZc+RUSaJ41vRuywjQDpP0t/oUf5/ddQhNW6JsPjVULW2EgHmuJ1mrr6ACtrmUdPlqtNXF1yfKySg==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
       '@modelcontextprotocol/sdk': ^1.25.2
@@ -1151,8 +1151,8 @@ packages:
     resolution: {integrity: sha512-dRB78srN/l6gqWulah9SrxeYnxeddIG30+GOqK/9OlLVyLg3HPnr6SqOWTWOXKRwC2eGYCkZ59NNuSgvSrpgOA==}
     engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
 
-  openai@7.57.0:
-    resolution: {integrity: sha512-RbmrdE5NdfW6nGq/FaCJ3KFCZpotoExPzruQUSMCTw/ouUFO08vpvVdSmgmPxQMFAiv9EXZCEXvcWYU+n6NzsQ==}
+  openai@7.62.0:
+    resolution: {integrity: sha512-dehzgY2anBfU3H+FfWHCVjhb9ZRYzahzNpvmMExTmMaeU11i51NJIMJPDctgLiP4+pCh53KIsLVQ66ucKyDNMA==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
       '@aws-sdk/credential-provider-node': '>=3.972.0 <4'
@@ -1367,7 +1367,7 @@ snapshots:
       turndown: 7.2.5
       yaml: 2.9.1
 
-  '@anthropic-ai/sdk@1.8.0':
+  '@anthropic-ai/sdk@1.12.0':
     dependencies:
       '@opentelemetry/api': 1.10.0
       json-schema-to-ts: 3.1.1
@@ -1453,7 +1453,7 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@google/genai@3.3.0':
+  '@google/genai@3.6.1':
     dependencies:
       google-auth-library: 10.9.1
       p-retry: 4.6.2
@@ -1969,7 +1969,7 @@ snapshots:
       fetch-blob: 3.2.0
       formdata-polyfill: 4.0.10
 
-  openai@7.57.0(google-auth-library@10.9.1)(ws@8.22.0):
+  openai@7.62.0(google-auth-library@10.9.1)(ws@8.22.0):
     optionalDependencies:
       google-auth-library: 10.9.1
       ws: 8.22.0
